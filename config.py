@@ -40,9 +40,11 @@ class Config:
     # ========================================================================
     
     # Session configuration
+    SESSION_TYPE = 'filesystem'  # Store sessions on the file system
     PERMANENT_SESSION_LIFETIME = timedelta(minutes=30)  # Session expires after 30 minutes
     SESSION_COOKIE_SECURE = False  # Set to True in production with HTTPS
     SESSION_COOKIE_HTTPONLY = True  # Prevent JavaScript from accessing cookies
+    SESSION_PERMANENT = True  # Make sessions persistent across browser restarts
     
     # Attendance Processing Settings
     MORNING_CUTOFF_TIME = '09:00'  # Default cut-off for morning classes
