@@ -154,11 +154,6 @@ Manage student and guardian information.
 * Address
 * Photo Upload (Optional)
 
-#### **Fingerprint Registration**
-
-* Capture Fingerprint
-* Store Biometric Template
-
 #### **Student List Table**
 
 * Name
